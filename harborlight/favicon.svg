@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Harborlight lantern mark">
+  <rect width="64" height="64" rx="14" fill="#c4471d"/>
+  <path d="M32 10c2.4 6.2 8 9.4 8 16.2 0 5.2-3.4 8.6-8 10.8-4.6-2.2-8-5.6-8-10.8C24 19.4 29.6 16.2 32 10Z" fill="#e0a106"/>
+  <rect x="26" y="38" width="12" height="10" rx="2" fill="#fff8f0"/>
+  <path d="M22 50h20v4H22z" fill="#c4471d"/>
+</svg>
